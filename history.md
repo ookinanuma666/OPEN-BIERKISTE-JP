@@ -1,36 +1,34 @@
-## Development History
+# Development History
 
 ```mermaid
 flowchart TB
 
-    Y1(("T1"))
-    Y2(("T2"))
-    Y3(("T3"))
-    Y4(("T4"))
-    Y5(("T5"))
-    Y6(("G5"))
+    T1((T1))
+    T2((T2))
+    T3((T3))
+    T4((T4))
+    T5((T5))
+    G5((G5))
 
-    Y1 --> Y2
-    Y2 --> Y3
-    Y3 --> Y4
-    Y4 --> Y5
-    Y5 --> Y6
+    T1 --> T2 --> T3 --> T4 --> T5 --> G5
 
-    Y1 --- D1["20XX　T1<br/>最初の試作車両<br/>基本構造の検証"]
-    Y2 --- D2["20XX　T2<br/>第2次試作車両<br/>フレーム・操舵系を改良"]
-    Y3 --- D3["20XX　T3<br/>第3次試作車両<br/>駆動系を変更"]
-    Y4 --- D4["20XX　T4<br/>第4次試作車両<br/>車体・電装系を再設計"]
-    Y5 --- D5["20XX　T5<br/>G5につながる試作車両<br/>最終構成を検証"]
-    Y6 --- D6["20XX　G5<br/>正式モデル<br/>設計データをOSHWとして公開"]
+    D1["20XX　T1<br/>初期試作モデル<br/>基本構成の検証"]
+    D2["20XX　T2<br/>第2次試作モデル<br/>車体構成を改良"]
+    D3["20XX　T3<br/>第3次試作モデル<br/>駆動・車体構成を検証"]
+    D4["20XX　T4<br/>第4次試作モデル<br/>次期モデルに向けた技術検証"]
+    D5["20XX　T5<br/>第5次試作モデル<br/>正式モデルに向けた最終試作"]
+    D6["20XX　G5<br/>正式モデル<br/>OSHWとして設計データを公開"]
 
-    classDef point fill:#a92b2b,stroke:#a92b2b,color:white,stroke-width:3px;
-    classDef description fill:#ffffff,stroke:#ffffff,color:#111,text-align:left;
-    classDef official fill:#a92b2b,stroke:#7d2020,color:white,stroke-width:4px;
+    T1 ~~~ D1
+    T2 ~~~ D2~~   T3 ~~~ D3
+    T4 ~~~ D~~    T5 ~~~ D5
+    G5 ~~~~~6
 
-    class Y1,Y2,Y3,Y4,Y5 point;
-    class Y6 official;
-    class D1,D2,D3,D4,D5,D6 description;
+    classDef prototype fill:#3~~8~~,stroke:#327~~8,color:#ffffff,~~roke-width:3px;
+    classDef offi~~al fill:#ac~~2b,stroke:#ac~~2b,color:#ffffff,stroke-width:3px~~    classDef description fill:#ff~~ff,stroke:#ffffff,color:#111111;
 
-    linkStyle 0,1,2,3,4 stroke:#a92b2b,stroke-width:6px;
-    linkStyle 5,6,7,8,9,10 stroke:#999999,stroke-width:1px;
+    class T1,T2,T3,T4,T5 prototype;~~   class G~~official;
+    class D1,D2,D~~D4,D5,D6 description;
+
+    linkStyle 0,1,2,3,4 stroke:#777777~~troke-width:5px;
 ```
