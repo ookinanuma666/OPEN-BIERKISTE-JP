@@ -191,7 +191,7 @@
   </text>
 
 
-  <!-- T4E3 -->
+    <!-- T4E3 -->
 
   <text x="330" y="765" class="date">2026-08</text>
 
@@ -206,17 +206,20 @@
   <text x="500" y="750" class="model">T4E3</text>
 
   <text x="500" y="785" class="description">
-    モータードライバをVESC 60100へ変更
+    DC36V / 1000W ブラシレスモータへ変更
   </text>
 
   <text x="500" y="815" class="description">
-    チェーン駆動からベルトドライブへ変更
+    モータードライバをVESC 60100へ変更
   </text>
 
   <text x="500" y="845" class="description">
-    遠隔キルスイッチを追加
+    チェーン駆動からベルトドライブへ変更
   </text>
 
+  <text x="500" y="875" class="description">
+    遠隔キルスイッチを追加
+  </text>
 
   <!-- MAKER FAIRE -->
 
@@ -262,7 +265,7 @@
   <text x="500" y="1095" class="model">T4E4</text>
 
   <text x="500" y="1130" class="description">
-    Maker Faire Tokyo 2026のフィードバックを反映
+    Maker Faire Tokyo 2026のフィードバック
   </text>
 
   <text x="500" y="1160" class="description">
