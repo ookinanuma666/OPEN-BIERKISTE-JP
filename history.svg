@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="1250"
+     viewBox="0 0 1000 1250">
+
+  <style>
+    .title {
+      font-family: Arial, "Noto Sans JP", sans-serif;
+      font-size: 34px;
+      font-weight: 700;
+      fill: #222;
+    }
+
+    .year {
+      font-family: Arial, "Noto Sans JP", sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      fill: #222;
+      text-anchor: end;
+    }
+
+    .model {
+      font-family: Arial, "Noto Sans JP", sans-serif;
+      font-size: 25px;
+      font-weight: 700;
+      fill: #222;
+    }
+
+    .description {
+      font-family: Arial, "Noto Sans JP", sans-serif;
+      font-size: 18px;
+      fill: #444;
+    }
+
+    .timeline {
+      stroke: #888;
+      stroke-width: 8;
+      stroke-linecap: round;
+    }
+
+    .prototype {
+      fill: #347dcc;
+      stroke: #ffffff;
+      stroke-width: 4;
+    }
+
+    .official {
+      fill: #b12c2c;
+      stroke: #ffffff;
+      stroke-width: 4;
+    }
+
+    .node-text {
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      fill: white;
+      text-anchor: middle;
+      dominant-baseline: middle;
+    }
+
+    .connector {
+      stroke: #b0b0b0;
+      stroke-width: 2;
+    }
+
+    .separator {
+      stroke: #dddddd;
+      stroke-width: 1;
+    }
+  </style>
+
+
+  <!-- ============================= -->
+  <!-- Title                         -->
+  <!-- ============================= -->
+
+  <text x="60" y="70" class="title">
+    Development History
+  </text>
+
+  <line x1="60" y1="95"
+        x2="940" y2="95"
+        class="separator"/>
+
+
+  <!-- ============================= -->
+  <!-- Main timeline                 -->
+  <!-- ============================= -->
+
+  <line x1="350" y1="170"
+        x2="350" y2="1110"
+        class="timeline"/>
+
+
+  <!-- ============================= -->
+  <!-- T1                            -->
+  <!-- ============================= -->
+
+  <text x="285" y="190" class="year">
+    20XX
+  </text>
+
+  <circle cx="350" cy="180" r="28"
+          class="prototype"/>
+
+  <text x="350" y="181"
+        class="node-text">
+    T1
+  </text>
+
+  <line x1="380" y1="180"
+        x2="420" y2="180"
+        class="connector"/>
+
+  <text x="440" y="175" class="model">
+    T1
+  </text>
+
+  <text x="440" y="207" class="description">
+    初期試作モデル
+  </text>
+
+  <text x="440" y="234" class="description">
+    基本構成の検証
+  </text>
+
+
+  <!-- ============================= -->
+  <!-- T2                            -->
+  <!-- ============================= -->
+
+  <text x="285" y="370" class="year">
+    20XX
+  </text>
+
+  <circle cx="350" cy="360" r="28"
+          class="prototype"/>
+
+  <text x="350" y="361"
+        class="node-text">
+    T2
+  </text>
+
+  <line x1="380" y1="360"
+        x2="420" y2="360"
+        class="connector"/>
+
+  <text x="440" y="355" class="model">
+    T2
+  </text>
+
+  <text x="440" y="387" class="description">
+    第2次試作モデル
+  </text>
+
+  <text x="440" y="414" class="description">
+    車体構成を改良
+  </text>
+
+
+  <!-- ============================= -->
+  <!-- T3                            -->
+  <!-- ============================= -->
+
+  <text x="285" y="550" class="year">
+    20XX
+  </text>
+
+  <circle cx="350" cy="540" r="28"
+          class="prototype"/>
+
+  <text x="350" y="541"
+        class="node-text">
+    T3
+  </text>
+
+  <line x1="380" y1="540"
+        x2="420" y2="540"
+        class="connector"/>
+
+  <text x="440" y="535" class="model">
+    T3
+  </text>
+
+  <text x="440" y="567" class="description">
+    第3次試作モデル
+  </text>
+
+  <text x="440" y="594" class="description">
+    駆動・車体構成を検証
+  </text>
+
+
+  <!-- ============================= -->
+  <!-- T4                            -->
+  <!-- ============================= -->
+
+  <text x="285" y="730" class="year">
+    20XX
+  </text>
+
+  <circle cx="350" cy="720" r="28"
+          class="prototype"/>
+
+  <text x="350" y="721"
+        class="node-text">
+    T4
+  </text>
+
+  <line x1="380" y1="720"
+        x2="420" y2="720"
+        class="connector"/>
+
+  <text x="440" y="715" class="model">
+    T4
+  </text>
+
+  <text x="440" y="747" class="description">
+    第4次試作モデル
+  </text>
+
+  <text x="440" y="774" class="description">
+    次期モデルに向けた技術検証
+  </text>
+
+
+  <!-- ============================= -->
+  <!-- T5                            -->
+  <!-- ============================= -->
+
+  <text x="285" y="910" class="year">
+    20XX
+  </text>
+
+  <circle cx="350" cy="900" r="28"
+          class="prototype"/>
+
+  <text x="350" y="901"
+        class="node-text">
+    T5
+  </text>
+
+  <line x1="380" y1="900"
+        x2="420" y2="900"
+        class="connector"/>
+
+  <text x="440" y="895" class="model">
+    T5
+  </text>
+
+  <text x="440" y="927" class="description">
+    第5次試作モデル
+  </text>
+
+  <text x="440" y="954" class="description">
+    正式モデルに向けた最終試作
+  </text>
+
+
+  <!-- ============================= -->
+  <!-- G5                            -->
+  <!-- ============================= -->
+
+  <text x="285" y="1090" class="year">
+    20XX
+  </text>
+
+  <circle cx="350" cy="1080" r="30"
+          class="official"/>
+
+  <text x="350" y="1081"
+        class="node-text">
+    G5
+  </text>
+
+  <line x1="382" y1="1080"
+        x2="420" y2="1080"
+        class="connector"/>
+
+  <text x="440" y="1075" class="model">
+    G5
+  </text>
+
+  <text x="440" y="1107" class="description">
+    正式モデル
+  </text>
+
+  <text x="440" y="1134" class="description">
+    OSHWとして設計データを公開
+  </text>
+
+</svg>
