@@ -52,5 +52,5 @@
 
 ## Maintainer
 
-**BOG-TECH-WORKS** ＆ **Beeeer-Car-Club**<br>
+**BOG-TECH-WORKS　大沼友哉　** ＆ **Beeeer-Car-Club**<br>
 Founder of Fahrende Bierkiste Japan
