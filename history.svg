@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1000"
-     height="1250"
-     viewBox="0 0 1000 1250">
+     width="1200"
+     height="1500"
+     viewBox="0 0 1200 1500">
 
   <style>
     .title {
       font-family: Arial, "Noto Sans JP", sans-serif;
-      font-size: 34px;
+      font-size: 38px;
       font-weight: 700;
       fill: #222;
     }
 
-    .year {
+    .date {
       font-family: Arial, "Noto Sans JP", sans-serif;
-      font-size: 26px;
+      font-size: 28px;
       font-weight: 700;
       fill: #222;
       text-anchor: end;
@@ -21,273 +21,147 @@
 
     .model {
       font-family: Arial, "Noto Sans JP", sans-serif;
-      font-size: 25px;
+      font-size: 28px;
       font-weight: 700;
       fill: #222;
     }
 
+    .event {
+      font-family: Arial, "Noto Sans JP", sans-serif;
+      font-size: 27px;
+      font-weight: 700;
+      fill: #a92b2b;
+    }
+
     .description {
       font-family: Arial, "Noto Sans JP", sans-serif;
-      font-size: 18px;
-      fill: #444;
+      font-size: 19px;
+      fill: #333;
     }
 
     .timeline {
-      stroke: #888;
+      stroke: #777;
       stroke-width: 8;
       stroke-linecap: round;
     }
 
     .prototype {
       fill: #347dcc;
-      stroke: #ffffff;
+      stroke: #fff;
       stroke-width: 4;
     }
 
     .official {
       fill: #b12c2c;
-      stroke: #ffffff;
+      stroke: #fff;
+      stroke-width: 4;
+    }
+
+    .event-node {
+      fill: #e08a20;
+      stroke: #fff;
       stroke-width: 4;
     }
 
     .node-text {
-      font-family: Arial, sans-serif;
-      font-size: 15px;
+      font-family: Arial, "Noto Sans JP", sans-serif;
+      font-size: 14px;
       font-weight: 700;
-      fill: white;
+      fill: #fff;
       text-anchor: middle;
       dominant-baseline: middle;
     }
 
     .connector {
-      stroke: #b0b0b0;
+      stroke: #aaa;
       stroke-width: 2;
     }
 
     .separator {
-      stroke: #dddddd;
+      stroke: #ddd;
       stroke-width: 1;
     }
   </style>
 
 
-  <!-- ============================= -->
-  <!-- Title                         -->
-  <!-- ============================= -->
+  <!-- TITLE -->
 
-  <text x="60" y="70" class="title">
+  <text x="70" y="70" class="title">
     Development History
   </text>
 
-  <line x1="60" y1="95"
-        x2="940" y2="95"
+  <line x1="70" y1="100"
+        x2="1130" y2="100"
         class="separator"/>
 
 
-  <!-- ============================= -->
-  <!-- Main timeline                 -->
-  <!-- ============================= -->
+  <!-- MAIN TIMELINE -->
 
-  <line x1="350" y1="170"
-        x2="350" y2="1110"
+  <line x1="400" y1="180"
+        x2="400" y2="1370"
         class="timeline"/>
 
 
-  <!-- ============================= -->
-  <!-- T1                            -->
-  <!-- ============================= -->
+  <!-- T4 -->
 
-  <text x="285" y="190" class="year">
-    20XX
-  </text>
+  <text x="330" y="205" class="date">2026-06</text>
 
-  <circle cx="350" cy="180" r="28"
-          class="prototype"/>
+  <circle cx="400" cy="195" r="31" class="prototype"/>
 
-  <text x="350" y="181"
-        class="node-text">
-    T1
-  </text>
+  <text x="400" y="196" class="node-text">T4</text>
 
-  <line x1="380" y1="180"
-        x2="420" y2="180"
+  <line x1="433" y1="195"
+        x2="475" y2="195"
         class="connector"/>
 
-  <text x="440" y="175" class="model">
-    T1
+  <text x="500" y="190" class="model">T4</text>
+
+  <text x="500" y="225" class="description">
+    G4の基本レイアウトを設計
   </text>
 
-  <text x="440" y="207" class="description">
-    初期試作モデル
+  <text x="500" y="255" class="description">
+    DC24V / 250W ブラシモータ MY016Z3
   </text>
 
-  <text x="440" y="234" class="description">
-    基本構成の検証
+  <text x="500" y="285" class="description">
+    YK31Cによるモータ制御
   </text>
 
 
-  <!-- ============================= -->
-  <!-- T2                            -->
-  <!-- ============================= -->
+  <!-- T4E1 -->
 
-  <text x="285" y="370" class="year">
-    20XX
-  </text>
+  <text x="330" y="385" class="date">2026-07</text>
 
-  <circle cx="350" cy="360" r="28"
-          class="prototype"/>
+  <circle cx="400" cy="375" r="31" class="prototype"/>
 
-  <text x="350" y="361"
-        class="node-text">
-    T2
-  </text>
+  <text x="400" y="376" class="node-text">E1</text>
 
-  <line x1="380" y1="360"
-        x2="420" y2="360"
+  <line x1="433" y1="375"
+        x2="475" y2="375"
         class="connector"/>
 
-  <text x="440" y="355" class="model">
-    T2
+  <text x="500" y="370" class="model">T4E1</text>
+
+  <text x="500" y="405" class="description">
+    急加速によるウィリー対策
   </text>
 
-  <text x="440" y="387" class="description">
-    第2次試作モデル
+  <text x="500" y="435" class="description">
+    スロットル入力にRC遅延回路を追加
   </text>
 
-  <text x="440" y="414" class="description">
-    車体構成を改良
+  <text x="500" y="465" class="description">
+    駆動軸をステンレスから鉄へ変更
   </text>
 
-
-  <!-- ============================= -->
-  <!-- T3                            -->
-  <!-- ============================= -->
-
-  <text x="285" y="550" class="year">
-    20XX
-  </text>
-
-  <circle cx="350" cy="540" r="28"
-          class="prototype"/>
-
-  <text x="350" y="541"
-        class="node-text">
-    T3
-  </text>
-
-  <line x1="380" y1="540"
-        x2="420" y2="540"
-        class="connector"/>
-
-  <text x="440" y="535" class="model">
-    T3
-  </text>
-
-  <text x="440" y="567" class="description">
-    第3次試作モデル
-  </text>
-
-  <text x="440" y="594" class="description">
-    駆動・車体構成を検証
+  <text x="500" y="495" class="description">
+    回転部品の固定をイモネジからマシンキーへ変更
   </text>
 
 
-  <!-- ============================= -->
-  <!-- T4                            -->
-  <!-- ============================= -->
+  <!-- T4E2 -->
 
-  <text x="285" y="730" class="year">
-    20XX
-  </text>
+  <text x="330" y="575" class="date">2026-07</text>
 
-  <circle cx="350" cy="720" r="28"
-          class="prototype"/>
-
-  <text x="350" y="721"
-        class="node-text">
-    T4
-  </text>
-
-  <line x1="380" y1="720"
-        x2="420" y2="720"
-        class="connector"/>
-
-  <text x="440" y="715" class="model">
-    T4
-  </text>
-
-  <text x="440" y="747" class="description">
-    第4次試作モデル
-  </text>
-
-  <text x="440" y="774" class="description">
-    次期モデルに向けた技術検証
-  </text>
-
-
-  <!-- ============================= -->
-  <!-- T5                            -->
-  <!-- ============================= -->
-
-  <text x="285" y="910" class="year">
-    20XX
-  </text>
-
-  <circle cx="350" cy="900" r="28"
-          class="prototype"/>
-
-  <text x="350" y="901"
-        class="node-text">
-    T5
-  </text>
-
-  <line x1="380" y1="900"
-        x2="420" y2="900"
-        class="connector"/>
-
-  <text x="440" y="895" class="model">
-    T5
-  </text>
-
-  <text x="440" y="927" class="description">
-    第5次試作モデル
-  </text>
-
-  <text x="440" y="954" class="description">
-    正式モデルに向けた最終試作
-  </text>
-
-
-  <!-- ============================= -->
-  <!-- G5                            -->
-  <!-- ============================= -->
-
-  <text x="285" y="1090" class="year">
-    20XX
-  </text>
-
-  <circle cx="350" cy="1080" r="30"
-          class="official"/>
-
-  <text x="350" y="1081"
-        class="node-text">
-    G5
-  </text>
-
-  <line x1="382" y1="1080"
-        x2="420" y2="1080"
-        class="connector"/>
-
-  <text x="440" y="1075" class="model">
-    G5
-  </text>
-
-  <text x="440" y="1107" class="description">
-    正式モデル
-  </text>
-
-  <text x="440" y="1134" class="description">
-    OSHWとして設計データを公開
-  </text>
-
-</svg>
+  <circle cx="400" cy="565" r="31" class="
