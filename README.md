@@ -47,6 +47,10 @@
 車両構造上の理由（大きなモーターやエンジンを使いたい）で、どうしても切断や穴あけ等の加工が必要な場合は、一般向けに販売されている無地のプラスチック製ボトルクレートを使用してください。
 それらの寸法については、メーカー製ビールケースと異なります。ご注意ください。
 
+# Development History
+
+![G4 Development History](images/development-history.svg)
+
 ## Maintainer
 
 **BOG-TECH-WORKS** ＆ **Beeeer-Car-Club**<br>
