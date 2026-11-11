@@ -49,7 +49,7 @@
 
 # Development History
 
-![G4 Development History](images/development-history.svg)
+![G4 Development History](images/history.svg)
 
 ## Maintainer
 
