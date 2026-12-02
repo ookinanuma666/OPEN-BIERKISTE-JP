@@ -89,7 +89,7 @@
   <!-- TITLE -->
 
   <text x="70" y="70" class="title">
-    Development History
+    OPEN-BIERKISTE-JP Type-G4 Development History
   </text>
 
   <line x1="70" y1="100"
@@ -123,11 +123,11 @@
   </text>
 
   <text x="500" y="255" class="description">
-    DC24V / 250W ブラシモータ MY016Z3
+    動力にブラシモータMY1016Z3（DC24V/250W）を採用
   </text>
 
   <text x="500" y="285" class="description">
-    YK31Cによるモータ制御
+    モータードライバーにYK31Cを採用
   </text>
 
 
@@ -146,19 +146,19 @@
   <text x="500" y="370" class="model">T4E1</text>
 
   <text x="500" y="405" class="description">
-    急加速によるウィリー対策
+    急加速によるウィリー対策としてスロットル入力にRC遅延回路を追加
   </text>
 
   <text x="500" y="435" class="description">
-    スロットル入力にRC遅延回路を追加
+    チェーン駆動にワンウェイクラッチを追加
   </text>
 
   <text x="500" y="465" class="description">
-    駆動軸をステンレスから鉄へ変更
+    アクスルシャフトの材質をステンレスから鉄に変更
   </text>
 
   <text x="500" y="495" class="description">
-    回転部品の固定をイモネジからマシンキーへ変更
+    アクスルまわり部品の固定をイモネジ締結からマシンキーへ変更
   </text>
 
 
@@ -181,15 +181,15 @@
   </text>
 
   <text x="500" y="625" class="description">
-    ナックルスピンドルの構造を改良
+    モータードライバーをS866互換コントローラーに変更
   </text>
 
   <text x="500" y="655" class="description">
-    S866互換コントローラーで制御
+    スピードメーターを追加
   </text>
 
   <text x="500" y="685" class="description">
-    スピードメーターを追加
+    ナックルスピンドルの構造を改良
   </text>
 
 
@@ -271,15 +271,15 @@
   </text>
 
   <text x="500" y="1160" class="description">
-    ステアリング機構の構造を変更
+    ブレーキをポストマウントからフラットマウントへ変更
   </text>
 
   <text x="500" y="1190" class="description">
-    ナックルスピンドルの構造をさらに改良
+    ステアリング機構の構造を変更
   </text>
 
   <text x="500" y="1220" class="description">
-    ブレーキをポストマウントからフラットマウントへ変更
+    ナックルスピンドルの構造をさらに改良
   </text>
 
 
