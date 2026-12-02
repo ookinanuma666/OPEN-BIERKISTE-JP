@@ -177,11 +177,11 @@
   <text x="500" y="560" class="model">T4E2</text>
 
   <text x="500" y="595" class="description">
-    駆動系の出力を強化
+    動力をブラシレスモータMY1018z（DC36V/500W）に変更
   </text>
 
   <text x="500" y="625" class="description">
-    DC36V / 500W ブラシレスモータへ変更
+    ナックルスピンドルの構造を改良
   </text>
 
   <text x="500" y="655" class="description">
@@ -208,19 +208,19 @@
   <text x="500" y="750" class="model">T4E3</text>
 
   <text x="500" y="785" class="description">
-    DC36V / 1000W ブラシレスモータへ変更
+    動力をブラシレスモータITO-90BL（DC36V/1000W）に変更
   </text>
 
   <text x="500" y="815" class="description">
-    モータードライバをVESC 60100へ変更
+    モータードライバーをVESC 60100HPへ変更
   </text>
 
   <text x="500" y="845" class="description">
-    チェーン駆動からベルトドライブへ変更
+    チェーン駆動（＃410）からベルトドライブ（HTD5M）へ変更
   </text>
 
   <text x="500" y="875" class="description">
-    遠隔キルスイッチを追加
+    ナックルスピンドルの構造をさらに改良
   </text>
 
   <!-- MAKER FAIRE -->
@@ -267,15 +267,15 @@
   <text x="500" y="1095" class="model">T4E4</text>
 
   <text x="500" y="1130" class="description">
-    Maker Faire Tokyo 2026のフィードバック
+    モーターを選択可能なユニット式に変更
   </text>
 
   <text x="500" y="1160" class="description">
-    ビールケースの脱着方法を変更
+    ステアリング機構の構造を変更
   </text>
 
   <text x="500" y="1190" class="description">
-    操舵機構の設計を変更
+    ナックルスピンドルの構造をさらに改良
   </text>
 
   <text x="500" y="1220" class="description">
