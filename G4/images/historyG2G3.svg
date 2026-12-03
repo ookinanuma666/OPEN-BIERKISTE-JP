@@ -164,7 +164,7 @@
  </text>
 
  <text x="500" y="520" class="description">
- 動力にガソリンエンジン168F（163cc）を採用
+ 動力をガソリンエンジン168F（163cc）に変更
  </text>
 
 
@@ -191,7 +191,7 @@
  </text>
 
  <text x="500" y="730" class="description">
- 動力にガソリンエンジン168F-2（196cc）を採用
+ 動力をガソリンエンジン168F-2（196cc）に変更
  </text>
 
  <text x="500" y="760" class="description">
@@ -226,7 +226,7 @@
  </text>
 
  <text x="500" y="970" class="description">
- 動力にガソリンエンジン170F（208cc）を採用
+ 動力をガソリンエンジン170F（208cc）に変更
  </text>
 
 
@@ -249,7 +249,7 @@
  </text>
 
  <text x="500" y="1130" class="description">
- 動力にガソリンエンジンCA0191（49cc）を採用
+ 動力をガソリンエンジンCA0191（49cc）に変更
  </text>
 
  <text x="500" y="1160" class="description">
@@ -282,11 +282,11 @@
  </text>
 
  <text x="500" y="1350" class="description">
- T4 / T4E1 / T4E2 / T4E3 の4台を展示
+ G3 / T4 / T4E1 / T4E2 / T4E3 の5台を展示
  </text>
 
  <text x="500" y="1380" class="description">
- 試乗イベントを開催
+ 屋内開催のためエンジンは始動せず灯火操作＆写真撮影の静態展示
  </text>
 
  <text x="500" y="1410" class="description">
@@ -309,7 +309,7 @@
  <text x="500" y="1505" class="model">G3kai</text>
 
  <text x="500" y="1540" class="description">
- 加速用のブラシレスモータMY1020（36V/500W）を追加
+ 加速用のブラシレスモータMY1020（36V/500W）を増設
  </text>
 
  <text x="500" y="1570" class="description">
