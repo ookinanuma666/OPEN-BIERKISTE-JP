@@ -14,4 +14,4 @@ Bierkiste G3 は、愛知県で活動するモノづくりサークル「BeeeerC
 日本国内におけるビールケースの運用ルールに適合していないことが判明したため、現在は開発を凍結しています。
 
 # Development History
-![G3 Development History](historyG2G3.svg)
+![G3 Development History](images/historyG2G3.svg)
