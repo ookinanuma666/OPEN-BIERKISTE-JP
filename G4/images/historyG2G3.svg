@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg"
  width="1200"
- height="1650"
- viewBox="0 0 1200 1650">
+ height="1850"
+ viewBox="0 0 1200 1850">
 
  <rect width="100%" height="100%" fill="#ffffff"/>
 
@@ -28,6 +28,13 @@
  fill: #222;
  }
 
+ .event {
+ font-family: Arial, "Noto Sans JP", sans-serif;
+ font-size: 27px;
+ font-weight: 700;
+ fill: #a92b2b;
+ }
+
  .description {
  font-family: Arial, "Noto Sans JP", sans-serif;
  font-size: 19px;
@@ -48,6 +55,12 @@
 
  .official {
  fill: #b12c2c;
+ stroke: #fff;
+ stroke-width: 4;
+ }
+
+ .event-node {
+ fill: #e08a20;
  stroke: #fff;
  stroke-width: 4;
  }
@@ -93,7 +106,7 @@
  <!-- MAIN TIMELINE -->
 
  <line x1="400" y1="180"
- x2="400" y2="1540"
+ x2="400" y2="1740"
  class="timeline"/>
 
 
@@ -252,48 +265,77 @@
  </text>
 
 
- <!-- G3kai -->
+ <!-- MAKER FAIRE -->
 
- <text x="330" y="1330" class="date">2026-08</text>
+ <text x="330" y="1330" class="date">2026-09</text>
 
- <circle cx="400" cy="1320" r="31" class="prototype"/>
+ <circle cx="400" cy="1320" r="31" class="event-node"/>
 
- <text x="400" y="1321" class="node-text">改</text>
+ <text x="400" y="1321" class="node-text">MFT</text>
 
  <line x1="433" y1="1320"
  x2="475" y2="1320"
  class="connector"/>
 
- <text x="500" y="1315" class="model">G3kai</text>
+ <text x="500" y="1315" class="event">
+ Maker Faire Tokyo 2026
+ </text>
 
  <text x="500" y="1350" class="description">
- 加速用のブラシレスモータMY1020（36V/500W）を追加
+ T4 / T4E1 / T4E2 / T4E3 の4台を展示
  </text>
 
  <text x="500" y="1380" class="description">
- DC36V系の加速システムを開発
+ 試乗イベントを開催
  </text>
 
  <text x="500" y="1410" class="description">
+ フィードバックを収集
+ </text>
+
+
+ <!-- G3kai -->
+
+ <text x="330" y="1520" class="date">2026-10</text>
+
+ <circle cx="400" cy="1510" r="31" class="prototype"/>
+
+ <text x="400" y="1511" class="node-text">改</text>
+
+ <line x1="433" y1="1510"
+ x2="475" y2="1510"
+ class="connector"/>
+
+ <text x="500" y="1505" class="model">G3kai</text>
+
+ <text x="500" y="1540" class="description">
+ 加速用のブラシレスモータMY1020（36V/500W）を追加
+ </text>
+
+ <text x="500" y="1570" class="description">
+ DC36V系の加速システムを開発
+ </text>
+
+ <text x="500" y="1600" class="description">
  ワンウェイクラッチでガソリンエンジンとモーターを合力
  </text>
 
- <text x="500" y="1440" class="description">
+ <text x="500" y="1630" class="description">
  最高速度67km/hを達成
  </text>
 
 
  <!-- DEVELOPMENT FROZEN -->
 
- <circle cx="400" cy="1530" r="33" class="frozen"/>
+ <circle cx="400" cy="1740" r="33" class="frozen"/>
 
- <text x="400" y="1531" class="node-text">END</text>
+ <text x="400" y="1741" class="node-text">END</text>
 
- <line x1="435" y1="1530"
- x2="475" y2="1530"
+ <line x1="435" y1="1740"
+ x2="475" y2="1740"
  class="connector"/>
 
- <text x="500" y="1538" class="model">
+ <text x="500" y="1748" class="model">
  開発凍結
  </text>
 
