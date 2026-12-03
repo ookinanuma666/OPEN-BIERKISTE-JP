@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+ width="1200"
+ height="1500"
+ viewBox="0 0 1200 1500">
+
+ <rect width="100%" height="100%" fill="#ffffff"/>
+
+ <style>
+ .title {
+ font-family: Arial, "Noto Sans JP", sans-serif;
+ font-size: 38px;
+ font-weight: 700;
+ fill: #222;
+ }
+
+ .model {
+ font-family: Arial, "Noto Sans JP", sans-serif;
+ font-size: 28px;
+ font-weight: 700;
+ fill: #222;
+ }
+
+ .description {
+ font-family: Arial, "Noto Sans JP", sans-serif;
+ font-size: 19px;
+ fill: #333;
+ }
+
+ .timeline {
+ stroke: #777;
+ stroke-width: 8;
+ stroke-linecap: round;
+ }
+
+ .prototype {
+ fill: #347dcc;
+ stroke: #fff;
+ stroke-width: 4;
+ }
+
+ .official {
+ fill: #b12c2c;
+ stroke: #fff;
+ stroke-width: 4;
+ }
+
+ .node-text {
+ font-family: Arial, "Noto Sans JP", sans-serif;
+ font-size: 14px;
+ font-weight: 700;
+ fill: #fff;
+ text-anchor: middle;
+ dominant-baseline: middle;
+ }
+
+ .connector {
+ stroke: #aaa;
+ stroke-width: 2;
+ }
+
+ .separator {
+ stroke: #ddd;
+ stroke-width: 1;
+ }
+ </style>
+
+
+ <!-- TITLE -->
+
+ <text x="70" y="70" class="title">
+ Bierkiste Tech tree
+ </text>
+
+ <line x1="70" y1="100"
+ x2="1130" y2="100"
+ class="separator"/>
+
+
+ <!-- MAIN TIMELINE -->
+
+ <line x1="400" y1="180"
+ x2="400" y2="1370"
+ class="timeline"/>
+
+
+ <!-- T1 -->
+
+ <circle cx="400" cy="205" r="31" class="prototype"/>
+
+ <text x="400" y="206" class="node-text">T1</text>
+
+ <line x1="433" y1="205"
+ x2="475" y2="205"
+ class="connector"/>
+
+ <text x="500" y="200" class="model">T1</text>
+
+ <text x="500" y="235" class="description">
+ YouTubeを参考にBierkisteを試作
+ </text>
+
+ <text x="500" y="265" class="description">
+ 車体は40mm角のアルミフレーム
+ </text>
+
+ <text x="500" y="295" class="description">
+ 動力にガソリンエンジンGX50（50cc）を採用
+ </text>
+
+ <text x="500" y="325" class="description">
+ 遠心クラッチでチェーン駆動
+ </text>
+
+
+ <!-- T2 -->
+
+ <circle cx="400" cy="430" r="31" class="prototype"/>
+
+ <text x="400" y="431" class="node-text">T2</text>
+
+ <line x1="433" y1="430"
+ x2="475" y2="430"
+ class="connector"/>
+
+ <text x="500" y="425" class="model">T2</text>
+
+ <text x="500" y="460" class="description">
+ ノンガス半自動溶接機を導入
+ </text>
+
+ <text x="500" y="490" class="description">
+ 車体は20×30 t2.3の角鋼管
+ </text>
+
+ <text x="500" y="520" class="description">
+ 動力にガソリンエンジン168F（163cc）を採用
+ </text>
+
+
+ <!-- G2 -->
+
+ <circle cx="400" cy="640" r="33" class="official"/>
+
+ <text x="400" y="641" class="node-text">G2</text>
+
+ <line x1="435" y1="640"
+ x2="475" y2="640"
+ class="connector"/>
+
+ <text x="500" y="635" class="model">G2</text>
+
+ <text x="500" y="670" class="description">
+ ステアリングのアライメントを変更
+ </text>
+
+ <text x="500" y="700" class="description">
+ フレームに補強プレートを追加
+ </text>
+
+ <text x="500" y="730" class="description">
+ 動力にガソリンエンジン168F-2（196cc）を採用
+ </text>
+
+ <text x="500" y="760" class="description">
+ 最高速度60km/hを達成
+ </text>
+
+ <text x="500" y="790" class="description">
+ YouTube＆ニコニコ動画に製作動画を投稿
+ </text>
+
+
+ <!-- G2kai -->
+
+ <circle cx="400" cy="880" r="31" class="prototype"/>
+
+ <text x="400" y="881" class="node-text">改</text>
+
+ <line x1="433" y1="880"
+ x2="475" y2="880"
+ class="connector"/>
+
+ <text x="500" y="875" class="model">G2kai</text>
+
+ <text x="500" y="910" class="description">
+ ステアリングの構造を変更
+ </text>
+
+ <text x="500" y="940" class="description">
+ 座席シートを木の板から革張りクッションに変更
+ </text>
+
+ <text x="500" y="970" class="description">
+ 動力にガソリンエンジン170F（208cc）を採用
+ </text>
+
+
+ <!-- G3 -->
+
+ <circle cx="400" cy="1070" r="33" class="official"/>
+
+ <text x="400" y="1071" class="node-text">G3</text>
+
+ <line x1="435" y1="1070"
+ x2="475" y2="1070"
+ class="connector"/>
+
+ <text x="500" y="1065" class="model">G3</text>
+
+ <text x="500" y="1100" class="description">
+ 車体フレームを再設計。全長が拡大
+ </text>
+
+ <text x="500" y="1130" class="description">
+ 動力にガソリンエンジンCA0191（49cc）を採用
+ </text>
+
+ <text x="500" y="1160" class="description">
+ 前輪用ブレーキを追加
+ </text>
+
+ <text x="500" y="1190" class="description">
+ ナンバー取得のため各種保安部品を追加
+ </text>
+
+ <text x="500" y="1220" class="description">
+ 第一種原動機付自転車（ミニカー）のナンバーを取得
+ </text>
+
+
+ <!-- G3kai -->
+
+ <circle cx="400" cy="1320" r="31" class="prototype"/>
+
+ <text x="400" y="1321" class="node-text">改</text>
+
+ <line x1="433" y1="1320"
+ x2="475" y2="1320"
+ class="connector"/>
+
+ <text x="500" y="1315" class="model">G3kai</text>
+
+ <text x="500" y="1350" class="description">
+ 加速用のブラシレスモータMY1020（36V/500W）を追加
+ </text>
+
+ <text x="500" y="1380" class="description">
+ DC36V系の加速システムを開発
+ </text>
+
+ <text x="500" y="1410" class="description">
+ ワンウェイクラッチでガソリンエンジンとモーターを合力
+ </text>
+
+ <text x="500" y="1440" class="description">
+ 最高速度67km/hを達成
+ </text>
+
+</svg>
