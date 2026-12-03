@@ -11,3 +11,4 @@ Bierkiste G2 は、愛知県で活動するMaker「BOG TECH WORKS」が製作し
 日本国内におけるビールケースの運用ルールに適合していないことが判明したため、現在は開発を凍結しています。
 
 # Development History
+![G2 Development History](historyG2G3.svg)
