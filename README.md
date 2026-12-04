@@ -1,4 +1,4 @@
-![banner](banner.jpg1)
+![banner](banner.jpg)
 # Welcome to the OPEN BIERKISTE JP!
 
 ![G4](G4.jpg)
