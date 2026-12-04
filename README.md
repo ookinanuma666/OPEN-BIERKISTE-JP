@@ -1,5 +1,8 @@
 ![banner](images/banner.jpg)
-# Welcome to the OPEN BIERKISTE JP!
+
+※現在開発中であり、仕様や回路が変更される可能性があります  
+
+## Welcome to the OPEN BIERKISTE JP!
 
 ![G4](images/banner2.jpg)
 
