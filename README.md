@@ -1,6 +1,6 @@
 ![banner](images/top.jpg)
 
-※工事です。BOM、組み立て説明書は準備中です。
+※工事です。BOM、組み立て説明書は準備中です。  
 ※現在開発中であり、仕様や回路が変更される可能性があります  
 
 ## Welcome to the OPEN BIERKISTE JP!
