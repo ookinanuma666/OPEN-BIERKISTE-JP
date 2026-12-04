@@ -2,7 +2,7 @@
 ![G4](images/IMG_2448.jpg)
 # History
 
-Bierkiste G2 は、愛知県で活動するMaker「BOG TECH WORKS」が製作したカート型のビアキステです。
+Bierkiste G2 は、愛知県で活動するMaker「BOG TECH WORKS」が製作したカート型のビアキステです。  
 5.5馬力のエンジンを搭載し、遠心クラッチで簡単に操縦することができます。
 
 > [!IMPORTANT]
