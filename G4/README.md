@@ -1,3 +1,4 @@
+![banner](images/t4s.jpg)
 # History
 
 Bierkiste G4 は、愛知県で活動するモノづくりサークル「BOG-TECH-WORKS」と「BeeeerCar倶楽部」が共同開発した小型の電動のビアキステです。
