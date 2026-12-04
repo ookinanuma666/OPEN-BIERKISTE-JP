@@ -1,4 +1,4 @@
-![banner](images/banner.jpg)
+![banner](images/top.jpg)
 
 ※現在開発中であり、仕様や回路が変更される可能性があります  
 
