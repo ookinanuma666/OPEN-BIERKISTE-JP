@@ -1,3 +1,4 @@
+![banner](images/mini.jpg)
 # History
 
 Bierkiste G3 は、日本の公道を合法的に走行することを目指したビアキステです。  
