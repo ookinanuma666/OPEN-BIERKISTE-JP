@@ -1,3 +1,5 @@
+
+![G4](images/IMG_2448.jpg)
 # History
 
 Bierkiste G2 は、愛知県で活動するMaker「BOG TECH WORKS」が製作したカート型のビアキステです。
