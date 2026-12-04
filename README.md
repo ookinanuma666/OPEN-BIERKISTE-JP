@@ -1,7 +1,7 @@
 ![banner](images/banner.jpg)
 # Welcome to the OPEN BIERKISTE JP!
 
-![G4](G4.jpg)
+![G4](G4 ver.1.0-バナー.png)
 
 日本版ビアキステのオープンソースハードウェアプロジェクトです。
 
